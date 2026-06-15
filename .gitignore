@@ -1,0 +1,4 @@
+nv/
+__pycache__/
+*.pyc
+data/house_prices.csv
